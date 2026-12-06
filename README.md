@@ -1,7 +1,5 @@
-<h1 align="center">Hi, I'm Karla Oviedo 👋</h1>
-
 <p align="center">
-  <b>Web Developer</b> · WordPress &amp; Elementor specialist · Custom plugin builder
+  <img src="https://raw.githubusercontent.com/karlaoviedo21/karlaoviedo21/main/assets/banner.svg" alt="Karla Oviedo, Web Developer" width="100%" />
 </p>
 
 <p align="center">
