@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/karlaoviedo21/karlaoviedo21/main/assets/banner.svg" alt="Karla Oviedo, Web Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/karlaoviedo21/karlaoviedo21/main/assets/banner.svg?v=2" alt="Karla Oviedo, Web Developer" width="100%" />
 </p>
 
 <p align="center">
